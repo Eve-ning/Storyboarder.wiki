@@ -10,7 +10,8 @@ This project revolves around the usage of a few things
 
 - Events
 - Modifiers
-- Timeline
+- Sprite
+- Storyboard
 
 ## Event
 
@@ -112,3 +113,5 @@ samples.Modify
     .Rotate(0.5f * (float) Math.PI)
     .TimeRange(1000, 2000);
 ```
+
+WIP
